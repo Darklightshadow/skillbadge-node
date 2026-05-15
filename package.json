@@ -1,0 +1,12 @@
+{
+  "name": "skillbadge-node",
+  "version": "1.0.0",
+  "description": "Hardhat node for SkillBadge",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "hardhat": "2.22.0"
+  }
+}
